@@ -44,7 +44,7 @@ public static class BuildScript
         PlayerSettings.companyName = "Mini"; PlayerSettings.productName = "MiniBR Blender Edition";
         PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Android, "com.mini.br.blenderedition");
         PlayerSettings.SetScriptingBackend(NamedBuildTarget.Android, ScriptingImplementation.IL2CPP);
-        PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARM64;
+        PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARMv7 | AndroidArchitecture.ARM64;
         PlayerSettings.Android.minSdkVersion = AndroidSdkVersions.AndroidApiLevel24;
         PlayerSettings.defaultInterfaceOrientation = UIOrientation.LandscapeLeft;
         System.IO.Directory.CreateDirectory("Builds");
