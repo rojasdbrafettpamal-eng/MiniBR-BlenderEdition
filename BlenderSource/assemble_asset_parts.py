@@ -1,4 +1,5 @@
 from pathlib import Path
+import gzip
 
 root = Path(__file__).resolve().parent.parent
 source = root / 'BlenderSource'
@@ -13,9 +14,12 @@ for filename, target in items.items():
         with target.open('wb') as output:
             for part in parts:
                 output.write(part.read_bytes())
-        if not target.read_bytes().startswith(b'BLENDER') and filename.endswith('.blend'):
-            target.unlink()
-            raise SystemExit('Las partes del archivo Blender no forman un .blend válido.')
+        if filename.endswith('.blend'):
+            data = target.read_bytes()
+            valid = gzip.decompress(data).startswith(b'BLENDER') if data.startswith(b'\x1f\x8b') else data.startswith(b'BLENDER')
+            if not valid:
+                target.unlink()
+                raise SystemExit('Las partes del archivo Blender no forman un .blend válido.')
         print('Reconstruido:', target.relative_to(root))
     elif not target.exists():
         raise SystemExit('Faltan partes y archivo completo para ' + filename)
