@@ -4,7 +4,7 @@ Proyecto Unity independiente basado en el original MiniBR (Unity 2022.3.45f1).
 QUÉ CAMBIÓ
 - Conserva los controles, el menú, las seis apariencias, el mapa, la zona, las armas, el bot y las reglas de la versión original.
 - Sustituye el aspecto visual de los combatientes por un modelo 3D original de superviviente y los árboles del escenario por un modelo 3D original de árbol.
-- Las mallas se crearon en Blender. El archivo editable BlenderSource/MiniBR_Original_Assets.blend va completo en el ZIP del proyecto; los FBX que Unity importa están en Assets/Models/Resources/. En el repositorio, reconstruye el .blend con `python3 BlenderSource/assemble_blend_parts.py`.
+- Las mallas se crearon en Blender. El archivo editable BlenderSource/MiniBR_Original_Assets.blend va completo en el ZIP del proyecto; los FBX que Unity importa están en Assets/Models/Resources/. En el repositorio, el flujo reconstruye automáticamente el .blend y el FBX del combatiente desde las partes almacenadas en GitHub.
 - El código conserva los modelos de primitivas originales como alternativa de seguridad si un FBX no se importa.
 - Es un modelo estático (sin animación/esqueleto); el combate y movimiento siguen el comportamiento original.
 
