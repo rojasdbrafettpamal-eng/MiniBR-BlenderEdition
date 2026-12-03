@@ -12,7 +12,7 @@ ABRIR
 Abre esta carpeta completa como proyecto con Unity 2022.3.45f1. No muevas los FBX fuera de Assets/Models/Resources: el juego los carga desde Resources. En Android usa arquitectura ARM64 y orientación horizontal, configuradas por el script de compilación.
 
 COMPILAR APK CON GITHUB ACTIONS
-El flujo de trabajo está en .github/workflows/build.yml y se inicia desde Actions → Build APK → Run workflow. El APK, si el trabajo termina correctamente, se publica como artefacto MiniBR-BlenderEdition-apk.
+El flujo de trabajo está en .github/workflows/build.yml y se inicia desde Actions → Build Android APK → Run workflow. El APK, si el trabajo termina correctamente, se publica como artefacto MiniBR-BlenderEdition-apk.
 GitHub necesita secretos válidos de Unity para iniciar el editor: UNITY_LICENSE, UNITY_EMAIL y UNITY_PASSWORD. No incluyas esos valores en los archivos del proyecto ni en mensajes públicos. La licencia debe ser una licencia autorizada de Unity; no se incluye ni se suplanta una licencia en esta entrega.
 
 CONTROLES
